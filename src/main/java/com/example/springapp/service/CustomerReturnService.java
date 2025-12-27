@@ -1,0 +1,12 @@
+package com.example.springapp.service;
+
+import com.example.springapp.model.CustomerReturn;
+import java.util.List;
+
+public interface CustomerReturnService {
+    CustomerReturn addCustomerReturn(CustomerReturn customerReturn);
+    List<CustomerReturn> getAllCustomerReturns();
+    CustomerReturn getCustomerReturnById(Long id);
+    CustomerReturn updateCustomerReturn(Long id, CustomerReturn customerReturn);
+    void deleteCustomerReturn(Long id);
+}
